@@ -109,12 +109,9 @@ LXQT_PREFIX=/usr ./build_all_cmake_projects.sh
 この時は、LXQtから ログアウトせずに ビルドしていました。
 
 また同じ `internal error` が出ました。  
-原因がわからず・・・数日後・・・
-```
-sudo apt update
-sudo apt upgrade
-```
-これで最新にしたところ ビルドできました。  
+原因がわからず・・・数日後・・・  
+`sudo apt update` そして `sudo apt upgrade`、
+これで最新にしたところ エラーが消えて ビルドできました。  
 たった これだけのこと。なんとも これには参りました。
 
 そして、`xi` という パッケージを探す時、  
