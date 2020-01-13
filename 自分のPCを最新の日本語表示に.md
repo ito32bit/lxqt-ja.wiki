@@ -22,7 +22,8 @@ Lubuntu 等は snapd のインストールが必要です。`sudo apt install sn
 snapd のインストール: <https://snapcraft.io/docs/installing-snapd>  
 
 ※2020年１月現在、この言語パックは作成中のため 最新の日本語が表示されない問題があります。
-(デスクトップマネージャー、ファイルマネージャー等)
+(デスクトップマネージャー、ファイルマネージャー等)  
+詳細はブログを参照して下さい: <https://ito32bit.github.io/blog/2020/lxqt-l10n-snap/>
 
 ## Githubから 開発中のLXQtをダウンロードしてビルドする  
 
