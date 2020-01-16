@@ -17,7 +17,6 @@ Ubuntu等、snapd がインストールされている環境であれば、次�
     /snap/lxqt-l10n-snap/current/setup
 ```
 
-こちらの方法が 下記の方法に比べて、 簡単に 日本語表示を新しく 出来ると思います。  
 Lubuntu 等は snapd のインストールが必要です。`sudo apt install snapd`  
 snapd のインストール: <https://snapcraft.io/docs/installing-snapd>  
 
@@ -29,10 +28,10 @@ snapd のインストール: <https://snapcraft.io/docs/installing-snapd>
 
 <https://github.com/lxqt/lxqt/wiki/Building-from-source>  
 
-LXQtの Wikiに方法が書かれています。  
+LXQtの 公式 Wikiに方法が書かれています。  
 git clone して ビルドします。  
 
-ビルド環境が必要です。詳しく書いてあります。ArchLinuxだと 簡単のようです。  
+ビルド環境が必要です。
 ビルドの実例: [[LXQtをソースからビルドする]]  
 
 ※Weblateに登録された翻訳が、Githubに取り込まれる(マージ)までに タイムラグがあります。
