@@ -20,7 +20,7 @@ Ubuntu等、snapd がインストールされている環境であれば、次�
 Lubuntu 等は snapd のインストールが必要です。`sudo apt install snapd`  
 snapd のインストール: <https://snapcraft.io/docs/installing-snapd>  
 
-※2020年１月現在、この言語パックは作成中のため 最新の日本語が表示されない問題があります。
+※2020年１月現在、最新の日本語が表示されない問題があります。
 (デスクトップマネージャー、ファイルマネージャー等)  
 詳細はブログを参照して下さい: <https://ito32bit.github.io/blog/2020/lxqt-l10n-snap/>
 
