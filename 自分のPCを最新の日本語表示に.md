@@ -56,6 +56,8 @@ git clone して ビルドします。
 
 <https://github.com/ito32bit/lxqt-ja>  
 
+**注: これは LXQt 0.14用です。**  
+
 緑色のボタン「Clone or download」をクリック。zipファイルを ダウンロードします。  
 使用方法は リンク先の下部に あります。  
 
