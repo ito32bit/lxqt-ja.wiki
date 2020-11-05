@@ -39,7 +39,7 @@ git clone して ビルドします。
 
 ## Weblateから翻訳ファイルをダウンロードする  
 
-<https://weblate.lxqt.org/languages/ja/lxqt/>  
+<https://translate.lxqt-project.org/languages/ja/>  
   
 - ここから各翻訳ファイル(拡張子.ts)をダウンロードします。  
 - .tsファイルを .qmファイルに変換します。(lreleaseコマンド)  
